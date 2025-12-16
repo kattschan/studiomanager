@@ -1,2 +1,3 @@
 [phases.setup]
 nixPkgs = ["nodejs-22_x"]
+nixpkgsArchive = "871b9fd269ff6246794583ce4ee1031e1da71895"
